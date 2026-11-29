@@ -18,6 +18,11 @@ Le format s’appuie sur [Keep a Changelog](https://keepachangelog.com/en/1.1.0/
 
 > Ce document est une traduction de [CHANGELOG.md](../../CHANGELOG.md). En cas de divergence, la version anglaise fait foi.
 
+## v1.8.2  - 2026-11-29
+
+### Fixed
+- Launchpad : la fermeture avec Échap s'effectue désormais avec un fondu fluide, comme lors d'un clic sur une zone vide.
+
 ## v1.8.1  - 2026-11-28
 
 ### Corrigé

@@ -18,6 +18,11 @@ De opmaak is gebaseerd op [Keep a Changelog](https://keepachangelog.com/en/1.1.0
 
 > Dit is een vertaling van [CHANGELOG.md](../../CHANGELOG.md). Bij verschillen is de Engelse versie leidend.
 
+## v1.8.2  - 2026-11-29
+
+### Fixed
+- Launchpad: Sluiten met Esc vervaagt nu soepel, net zoals bij een klik op een lege plek.
+
 ## v1.8.1  - 2026-11-28
 
 ### Opgelost

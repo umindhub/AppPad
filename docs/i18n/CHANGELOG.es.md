@@ -18,6 +18,11 @@ El formato se basa en [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) y
 
 > Este documento es una traducción de [CHANGELOG.md](../../CHANGELOG.md). En caso de discrepancia, prevalece la versión en inglés.
 
+## v1.8.2  - 2026-11-29
+
+### Fixed
+- Launchpad: Al cerrar con Esc ahora se desvanece con una animación suave, igual que al hacer clic en un espacio vacío.
+
 ## v1.8.1  - 2026-11-28
 
 ### Corregido

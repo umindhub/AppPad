@@ -18,6 +18,11 @@ Das Format basiert auf [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 
 > Dies ist eine Übersetzung von [CHANGELOG.md](../../CHANGELOG.md). Bei Abweichungen gilt die englische Fassung.
 
+## v1.8.2  - 2026-11-29
+
+### Fixed
+- Launchpad: Beim Schließen mit Esc wird jetzt sanft ausgeblendet, genau wie beim Klicken auf eine leere Stelle.
+
 ## v1.8.1  - 2026-11-28
 
 ### Behoben
