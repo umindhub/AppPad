@@ -18,6 +18,11 @@ Il formato si basa su [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) e
 
 > Questo documento è una traduzione di [CHANGELOG.md](../../CHANGELOG.md). In caso di differenze, fa fede la versione inglese.
 
+## v1.8.3  - 2026-12-01
+
+### Modificato
+- Flussi di lavoro: Calcolatrice migliorata, che ora supporta i separatori delle migliaia (es. 29,000), l’input a larghezza piena e i simboli di valuta.
+
 ## v1.8.2  - 2026-11-29
 
 ### Fixed

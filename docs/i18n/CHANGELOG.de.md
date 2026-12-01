@@ -18,6 +18,11 @@ Das Format basiert auf [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 
 > Dies ist eine Übersetzung von [CHANGELOG.md](../../CHANGELOG.md). Bei Abweichungen gilt die englische Fassung.
 
+## v1.8.3  - 2026-12-01
+
+### Geändert
+- Workflows: Verbesserter Rechner, der jetzt Tausendertrennzeichen (z. B. 29,000), Eingaben in voller Breite und Währungszeichen versteht.
+
 ## v1.8.2  - 2026-11-29
 
 ### Fixed

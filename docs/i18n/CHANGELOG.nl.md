@@ -18,6 +18,11 @@ De opmaak is gebaseerd op [Keep a Changelog](https://keepachangelog.com/en/1.1.0
 
 > Dit is een vertaling van [CHANGELOG.md](../../CHANGELOG.md). Bij verschillen is de Engelse versie leidend.
 
+## v1.8.3  - 2026-12-01
+
+### Gewijzigd
+- Workflows: Verbeterde rekenmachine, die nu duizendtalscheiding (bijv. 29,000), invoer op volle breedte en valutatekens begrijpt.
+
 ## v1.8.2  - 2026-11-29
 
 ### Fixed

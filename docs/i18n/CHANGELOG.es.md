@@ -18,6 +18,11 @@ El formato se basa en [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) y
 
 > Este documento es una traducción de [CHANGELOG.md](../../CHANGELOG.md). En caso de discrepancia, prevalece la versión en inglés.
 
+## v1.8.3  - 2026-12-01
+
+### Cambiado
+- Flujos de trabajo: Calculadora mejorada, que ahora admite separadores de miles (p. ej. 29,000), entrada de ancho completo y signos de moneda.
+
 ## v1.8.2  - 2026-11-29
 
 ### Fixed

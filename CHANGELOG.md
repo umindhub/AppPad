@@ -17,6 +17,11 @@ All notable changes to AppPad are documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/).
 
+## v1.8.3  - 2026-12-01
+
+### Changed
+- Workflows: Improved the calculator, which now handles thousands separators (e.g. 29,000), full-width input and currency signs.
+
 ## v1.8.2  - 2026-11-29
 
 ### Fixed
