@@ -18,6 +18,11 @@ De opmaak is gebaseerd op [Keep a Changelog](https://keepachangelog.com/en/1.1.0
 
 > Dit is een vertaling van [CHANGELOG.md](../../CHANGELOG.md). Bij verschillen is de Engelse versie leidend.
 
+## v1.8.4  - 2026-12-03
+
+### Gewijzigd
+- Launchpad: Zoeken verbeterd.
+
 ## v1.8.3  - 2026-12-01
 
 ### Gewijzigd

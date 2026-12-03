@@ -18,6 +18,11 @@ El formato se basa en [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) y
 
 > Este documento es una traducción de [CHANGELOG.md](../../CHANGELOG.md). En caso de discrepancia, prevalece la versión en inglés.
 
+## v1.8.4  - 2026-12-03
+
+### Cambiado
+- Launchpad: Búsqueda mejorada.
+
 ## v1.8.3  - 2026-12-01
 
 ### Cambiado
