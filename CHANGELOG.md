@@ -17,6 +17,14 @@ All notable changes to AppPad are documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/).
 
+## v1.8.5  - 2026-12-21
+
+### Changed
+- Clipboard: When a copied image is stored in another app's data folder (such as WeChat) and can't be read, the preview now explains how to fix it by granting Full Disk Access.
+
+### Fixed
+- Clipboard: Memory use no longer keeps growing when browsing many images, for example search results that match text inside images. It is released when the panel closes.
+
 ## v1.8.4  - 2026-12-03
 
 ### Changed

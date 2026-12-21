@@ -18,6 +18,14 @@ El formato se basa en [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) y
 
 > Este documento es una traducción de [CHANGELOG.md](../../CHANGELOG.md). En caso de discrepancia, prevalece la versión en inglés.
 
+## v1.8.5  - 2026-12-21
+
+### Cambiado
+- Portapapeles: Cuando una imagen copiada está en la carpeta de datos de otra app (como WeChat) y no se puede leer, la vista previa ahora explica cómo solucionarlo concediendo acceso total al disco.
+
+### Corregido
+- Portapapeles: El uso de memoria ya no sigue creciendo al ver muchas imágenes, por ejemplo resultados de búsqueda que coinciden con texto dentro de imágenes. Se libera al cerrar el panel.
+
 ## v1.8.4  - 2026-12-03
 
 ### Cambiado

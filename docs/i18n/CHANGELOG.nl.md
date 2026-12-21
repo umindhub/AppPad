@@ -18,6 +18,14 @@ De opmaak is gebaseerd op [Keep a Changelog](https://keepachangelog.com/en/1.1.0
 
 > Dit is een vertaling van [CHANGELOG.md](../../CHANGELOG.md). Bij verschillen is de Engelse versie leidend.
 
+## v1.8.5  - 2026-12-21
+
+### Gewijzigd
+- Klembord: Als een gekopieerde afbeelding in de gegevensmap van een andere app staat (zoals WeChat) en niet kan worden gelezen, legt de voorvertoning nu uit hoe je dit oplost met volledige schijftoegang.
+
+### Opgelost
+- Klembord: Het geheugengebruik blijft niet meer groeien bij het bekijken van veel afbeeldingen, bijvoorbeeld zoekresultaten die overeenkomen met tekst in afbeeldingen. Het wordt vrijgegeven zodra het paneel wordt gesloten.
+
 ## v1.8.4  - 2026-12-03
 
 ### Gewijzigd

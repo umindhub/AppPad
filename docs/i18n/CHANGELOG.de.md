@@ -18,6 +18,14 @@ Das Format basiert auf [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 
 > Dies ist eine Übersetzung von [CHANGELOG.md](../../CHANGELOG.md). Bei Abweichungen gilt die englische Fassung.
 
+## v1.8.5  - 2026-12-21
+
+### Geändert
+- Zwischenablage: Liegt ein kopiertes Bild im Datenordner einer anderen App (z. B. WeChat) und kann nicht gelesen werden, erklärt die Vorschau jetzt, wie sich das mit dem vollständigen Festplattenzugriff beheben lässt.
+
+### Behoben
+- Zwischenablage: Der Speicherverbrauch wächst nicht mehr weiter an, wenn viele Bilder durchgesehen werden, etwa Suchergebnisse mit Text in Bildern. Er wird freigegeben, sobald das Fenster geschlossen wird.
+
 ## v1.8.4  - 2026-12-03
 
 ### Geändert

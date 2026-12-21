@@ -18,6 +18,14 @@ Il formato si basa su [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) e
 
 > Questo documento è una traduzione di [CHANGELOG.md](../../CHANGELOG.md). In caso di differenze, fa fede la versione inglese.
 
+## v1.8.5  - 2026-12-21
+
+### Modificato
+- Appunti: quando un’immagine copiata si trova nella cartella dati di un’altra app (come WeChat) e non può essere letta, l’anteprima ora spiega come risolvere concedendo l’accesso completo al disco.
+
+### Corretto
+- Appunti: l’uso della memoria non continua più a crescere quando si sfogliano molte immagini, ad esempio i risultati di ricerca che corrispondono al testo nelle immagini. Viene rilasciata alla chiusura del pannello.
+
 ## v1.8.4  - 2026-12-03
 
 ### Modificato

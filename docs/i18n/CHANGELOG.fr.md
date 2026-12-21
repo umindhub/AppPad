@@ -18,6 +18,14 @@ Le format s’appuie sur [Keep a Changelog](https://keepachangelog.com/en/1.1.0/
 
 > Ce document est une traduction de [CHANGELOG.md](../../CHANGELOG.md). En cas de divergence, la version anglaise fait foi.
 
+## v1.8.5  - 2026-12-21
+
+### Modifié
+- Presse-papiers : lorsqu’une image copiée se trouve dans le dossier de données d’une autre app (comme WeChat) et ne peut pas être lue, l’aperçu explique désormais comment résoudre le problème en accordant l’accès complet au disque.
+
+### Corrigé
+- Presse-papiers : l’utilisation de la mémoire ne continue plus d’augmenter lors de la consultation de nombreuses images, par exemple des résultats de recherche correspondant à du texte dans des images. Elle est libérée à la fermeture du panneau.
+
 ## v1.8.4  - 2026-12-03
 
 ### Modifié
