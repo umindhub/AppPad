@@ -18,6 +18,11 @@ Le format s’appuie sur [Keep a Changelog](https://keepachangelog.com/en/1.1.0/
 
 > Ce document est une traduction de [CHANGELOG.md](../../CHANGELOG.md). En cas de divergence, la version anglaise fait foi.
 
+## v1.8.6  - 2026-12-24
+
+### Modifications
+- AppPad: Utilisation de la mémoire optimisée.
+
 ## v1.8.5  - 2026-12-21
 
 ### Modifié

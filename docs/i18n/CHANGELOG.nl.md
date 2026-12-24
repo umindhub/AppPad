@@ -18,6 +18,11 @@ De opmaak is gebaseerd op [Keep a Changelog](https://keepachangelog.com/en/1.1.0
 
 > Dit is een vertaling van [CHANGELOG.md](../../CHANGELOG.md). Bij verschillen is de Engelse versie leidend.
 
+## v1.8.6  - 2026-12-24
+
+### Gewijzigd
+- AppPad: Geheugengebruik geoptimaliseerd.
+
 ## v1.8.5  - 2026-12-21
 
 ### Gewijzigd
