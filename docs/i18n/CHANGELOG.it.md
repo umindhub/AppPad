@@ -18,6 +18,11 @@ Il formato si basa su [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) e
 
 > Questo documento è una traduzione di [CHANGELOG.md](../../CHANGELOG.md). In caso di differenze, fa fede la versione inglese.
 
+## v1.8.7  - 2026-12-24
+
+### Changed
+- Impostazioni: Migliorate le impostazioni predefinite.
+
 ## v1.8.6  - 2026-12-24
 
 ### Modifiche

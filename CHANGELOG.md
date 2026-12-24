@@ -17,6 +17,11 @@ All notable changes to AppPad are documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/).
 
+## v1.8.7  - 2026-12-24
+
+### Changed
+- Settings: Improved the default settings.
+
 ## v1.8.6  - 2026-12-24
 
 ### Changed
