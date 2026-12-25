@@ -18,6 +18,11 @@ Das Format basiert auf [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 
 > Dies ist eine Übersetzung von [CHANGELOG.md](../../CHANGELOG.md). Bei Abweichungen gilt die englische Fassung.
 
+## v1.8.9  - 2026-12-25
+
+### Geändert
+- Workflows: Countdown-Workflow verbessert.
+
 ## v1.8.8  - 2026-12-25
 
 ### Changed

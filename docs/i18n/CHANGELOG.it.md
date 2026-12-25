@@ -18,6 +18,11 @@ Il formato si basa su [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) e
 
 > Questo documento è una traduzione di [CHANGELOG.md](../../CHANGELOG.md). In caso di differenze, fa fede la versione inglese.
 
+## v1.8.9  - 2026-12-25
+
+### Modificato
+- Flussi di lavoro: Migliorato il flusso del conto alla rovescia.
+
 ## v1.8.8  - 2026-12-25
 
 ### Changed
