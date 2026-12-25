@@ -18,6 +18,11 @@ Il formato si basa su [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) e
 
 > Questo documento è una traduzione di [CHANGELOG.md](../../CHANGELOG.md). In caso di differenze, fa fede la versione inglese.
 
+## v1.8.8  - 2026-12-25
+
+### Changed
+- Scorciatoie app: Migliorato il funzionamento delle scorciatoie.
+
 ## v1.8.7  - 2026-12-24
 
 ### Changed
