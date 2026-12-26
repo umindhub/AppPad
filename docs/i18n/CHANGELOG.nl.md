@@ -18,6 +18,13 @@ De opmaak is gebaseerd op [Keep a Changelog](https://keepachangelog.com/en/1.1.0
 
 > Dit is een vertaling van [CHANGELOG.md](../../CHANGELOG.md). Bij verschillen is de Engelse versie leidend.
 
+## v1.9.0  - 2026-12-26
+
+### Toegevoegd
+#### Workflows
+- Stel in workflows snel globale sneltoetsen voor apps in.
+- Workflows tonen nu ook globale sneltoetsen.
+
 ## v1.8.9  - 2026-12-25
 
 ### Gewijzigd

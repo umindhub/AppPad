@@ -18,6 +18,13 @@ Das Format basiert auf [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 
 > Dies ist eine Übersetzung von [CHANGELOG.md](../../CHANGELOG.md). Bei Abweichungen gilt die englische Fassung.
 
+## v1.9.0  - 2026-12-26
+
+### Hinzugefügt
+#### Workflows
+- Globale Tastenkürzel für Apps lassen sich in Workflows schnell festlegen.
+- Workflows zeigen jetzt auch globale Tastenkürzel an.
+
 ## v1.8.9  - 2026-12-25
 
 ### Geändert

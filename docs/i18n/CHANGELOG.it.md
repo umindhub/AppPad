@@ -18,6 +18,13 @@ Il formato si basa su [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) e
 
 > Questo documento è una traduzione di [CHANGELOG.md](../../CHANGELOG.md). In caso di differenze, fa fede la versione inglese.
 
+## v1.9.0  - 2026-12-26
+
+### Aggiunto
+#### Flussi di lavoro
+- Imposta rapidamente le scorciatoie globali per le app nei flussi di lavoro.
+- I flussi di lavoro ora mostrano anche le scorciatoie globali.
+
 ## v1.8.9  - 2026-12-25
 
 ### Modificato

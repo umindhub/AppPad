@@ -18,6 +18,13 @@ El formato se basa en [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) y
 
 > Este documento es una traducción de [CHANGELOG.md](../../CHANGELOG.md). En caso de discrepancia, prevalece la versión en inglés.
 
+## v1.9.0  - 2026-12-26
+
+### Añadido
+#### Flujos de trabajo
+- Configura rápidamente atajos globales para apps en los flujos de trabajo.
+- Los flujos de trabajo ahora también muestran los atajos globales.
+
 ## v1.8.9  - 2026-12-25
 
 ### Cambiado
