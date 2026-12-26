@@ -18,6 +18,12 @@ Das Format basiert auf [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 
 > Dies ist eine Übersetzung von [CHANGELOG.md](../../CHANGELOG.md). Bei Abweichungen gilt die englische Fassung.
 
+## v1.9.1  - 2026-12-26
+
+### Geändert
+- Workflows: Anzeige der Bildlaufleiste verbessert.
+- Zwischenablage: Anzeige der Bildlaufleiste verbessert.
+
 ## v1.9.0  - 2026-12-26
 
 ### Hinzugefügt

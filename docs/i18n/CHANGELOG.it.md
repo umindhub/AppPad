@@ -18,6 +18,12 @@ Il formato si basa su [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) e
 
 > Questo documento è una traduzione di [CHANGELOG.md](../../CHANGELOG.md). In caso di differenze, fa fede la versione inglese.
 
+## v1.9.1  - 2026-12-26
+
+### Modificato
+- Flussi di lavoro: Migliorata la visualizzazione della barra di scorrimento.
+- Appunti: Migliorata la visualizzazione della barra di scorrimento.
+
 ## v1.9.0  - 2026-12-26
 
 ### Aggiunto

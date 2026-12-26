@@ -18,6 +18,12 @@ El formato se basa en [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) y
 
 > Este documento es una traducción de [CHANGELOG.md](../../CHANGELOG.md). En caso de discrepancia, prevalece la versión en inglés.
 
+## v1.9.1  - 2026-12-26
+
+### Cambiado
+- Flujos de trabajo: Se ha mejorado la visualización de la barra de desplazamiento.
+- Portapapeles: Se ha mejorado la visualización de la barra de desplazamiento.
+
 ## v1.9.0  - 2026-12-26
 
 ### Añadido

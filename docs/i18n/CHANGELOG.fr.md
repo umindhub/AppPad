@@ -18,6 +18,12 @@ Le format s’appuie sur [Keep a Changelog](https://keepachangelog.com/en/1.1.0/
 
 > Ce document est une traduction de [CHANGELOG.md](../../CHANGELOG.md). En cas de divergence, la version anglaise fait foi.
 
+## v1.9.1  - 2026-12-26
+
+### Modifié
+- Workflows: Amélioration de l’affichage de la barre de défilement.
+- Presse-papiers: Amélioration de l’affichage de la barre de défilement.
+
 ## v1.9.0  - 2026-12-26
 
 ### Ajouté

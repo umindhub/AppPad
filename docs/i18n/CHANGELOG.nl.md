@@ -18,6 +18,12 @@ De opmaak is gebaseerd op [Keep a Changelog](https://keepachangelog.com/en/1.1.0
 
 > Dit is een vertaling van [CHANGELOG.md](../../CHANGELOG.md). Bij verschillen is de Engelse versie leidend.
 
+## v1.9.1  - 2026-12-26
+
+### Gewijzigd
+- Workflows: Weergave van de schuifbalk verbeterd.
+- Klembord: Weergave van de schuifbalk verbeterd.
+
 ## v1.9.0  - 2026-12-26
 
 ### Toegevoegd
